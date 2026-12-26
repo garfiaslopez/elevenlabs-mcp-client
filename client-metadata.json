@@ -1,0 +1,16 @@
+{
+  "client_id": "https://garfiaslopez.github.io/elevenlabs-mcp-client/client-metadata.json",
+  "client_name": "ElevenLabs local MCP connector",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://localhost:15847/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
